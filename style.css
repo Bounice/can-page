@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(0, 0, 0, 0.801);
+    font-family: algerian;
+    font-size: 20px;
+    text-align: center;
+}
+.container{
+    width: 30%;
+    background-color: brown;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 10px;
+    
+}
+.container img{
+    width: 40%;
+    height: 20vh;
+    border: 5px;
+    border-radius: 70px;
+    margin-bottom: 20px;
+}
+.container h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: white;
+} 
+.container h3{
+    font-size: 14px;
+    color: yellow;
+    font-family: arial;
+    margin-bottom: 10px;
+}
+.container p{
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;   
+}
+.sec1 p{
+    
+    border: none;
+    background-color: blue;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 10px;
+
+
+}
